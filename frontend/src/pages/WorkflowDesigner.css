@@ -1,0 +1,117 @@
+.workflow-designer-wrapper {
+  width: 100%;
+  height: 100%;
+}
+
+/* React Flow overrides */
+.react-flow__node {
+  font-size: 12px;
+}
+
+.react-flow__handle {
+  width: 8px;
+  height: 8px;
+}
+
+.react-flow__minimap {
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
+}
+
+/* Left panel - Node components */
+.node-component-item {
+  padding: 10px 12px;
+  margin: 4px 8px;
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 8px;
+  cursor: grab;
+  transition: all 0.2s ease;
+  font-size: 13px;
+  user-select: none;
+}
+
+.node-component-item:hover {
+  background: #e6f7ff;
+  border-color: #91d5ff;
+  transform: translateX(4px);
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.15);
+}
+
+.node-component-item:active {
+  cursor: grabbing;
+  transform: scale(0.98);
+}
+
+.node-category-title {
+  font-weight: 600;
+  margin: 16px 0 8px 0;
+  color: #1890ff;
+}
+
+/* Debug drawer */
+.debug-input-section {
+  margin-bottom: 16px;
+}
+
+.debug-input-section textarea {
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.debug-input-section textarea:focus {
+  border-color: #1677ff;
+  box-shadow: 0 0 0 2px rgba(22, 119, 255, 0.1);
+}
+
+/* Execution log */
+.execution-log {
+  max-height: 300px;
+  overflow-y: auto;
+  background: #001529;
+  padding: 12px;
+  border-radius: 8px;
+  color: #52c41a;
+  font-family: 'Cascadia Code', 'Fira Code', 'Courier New', monospace;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.log-entry {
+  margin-bottom: 6px;
+  padding: 4px 8px;
+  border-left: 3px solid #1890ff;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 0 4px 4px 0;
+}
+
+.log-entry.error {
+  border-left-color: #ff4d4f;
+  color: #ff4d4f;
+}
+
+.log-entry.success {
+  border-left-color: #52c41a;
+}
+
+/* Ant Design Collapse overrides for node panel */
+.ant-collapse {
+  border: none !important;
+  background: transparent !important;
+}
+
+.ant-collapse > .ant-collapse-item {
+  border-bottom: none !important;
+}
+
+.ant-collapse > .ant-collapse-item > .ant-collapse-header {
+  padding: 8px 16px !important;
+  font-size: 13px;
+  font-weight: 500;
+  color: #333;
+}
+
+.ant-collapse > .ant-collapse-item > .ant-collapse-content > .ant-collapse-content-box {
+  padding: 0 !important;
+}
