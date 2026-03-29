@@ -186,7 +186,7 @@ MIT License
 ## 联系方式
 
 - 项目 Issues: GitHub Issues
-- 技术支持：[your-email@example.com]
+- 技术支持：[3326884136@qq.com]
 
 ---
 
